@@ -12,10 +12,12 @@
     "clsx": "^2.1.0",
     "framer-motion": "^11.0.20",
     "mini-svg-data-uri": "^1.4.4",
+    "mongoose": "^9.0.2",
     "next": "14.1.4",
     "ogui": "file:",
     "react": "^18",
     "react-dom": "^18",
+    "react-quill": "^2.0.0",
     "simplex-noise": "^4.0.1",
     "tailwind-merge": "^2.2.2",
     "techmaster-academy": "file:"
