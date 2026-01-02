@@ -36,6 +36,11 @@ function Navbar({ className }: { className?: string }) {
             </HoveredLink>
                </div>
             </MenuItem>
+            <Link href={"/blogs"}>
+            <MenuItem setActive={setActive} active={active} item="Blogs">
+
+            </MenuItem>
+            </Link>
             <Link href={"/contact"}>
             <MenuItem setActive={setActive} active={active} item="Contact Us">
             
